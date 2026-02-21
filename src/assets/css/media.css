@@ -1,0 +1,314 @@
+@media (max-width: 991.98px) {
+  .lang {
+    display: none;
+    margin-top: 30px;
+  }
+
+  .lang ul li {
+    width: 100%;
+    text-align: left;
+    background-color: #fff;
+    margin-right: 0;
+    padding-left: 15px;
+  }
+
+  .lang ul li a {
+    color: #000;
+  }
+
+  .margintop {
+    margin-top: 70px;
+  }
+
+  .app h2 {
+    margin-top: 0;
+  }
+
+  .f1 img {
+    width: 150px;
+  }
+}
+
+@media (max-width: 767.98px) {
+
+  .tabata h1,
+  .tabata h2 {
+    margin: 0;
+    font-size: 23px;
+  }
+
+  .app h2 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .app p {
+    font-size: 15px;
+    text-align: center;
+  }
+
+  .f2 h4,
+  .f3 h4 {
+    margin: 20px 0;
+  }
+
+  .why h1,
+  .why span {
+    font-size: 35px;
+    margin: 0;
+  }
+
+  .study h3 {
+    font-size: 30px;
+  }
+
+  .study p {
+    font-size: 13px;
+  }
+
+  .study a {
+    padding: 6px 20px;
+    font-size: 12px;
+    margin: 0;
+  }
+
+  .f1 img {
+    width: 180px;
+  }
+
+  .book img {
+    width: 100%;
+  }
+
+  .img:before {
+    opacity: 1 !important;
+  }
+
+  .forms {
+    padding: 20px 15px;
+  }
+
+  .margin {
+    margin: 50px 0px;
+  }
+}
+
+@media (max-width: 575.98px) {
+
+  .blog h3 {
+    margin-bottom: 10px;
+    margin-top: 30px;
+  }
+
+  .tabata p {
+    font-size: 14px;
+  }
+
+  .tabata ul li {
+    font-size: 14px;
+  }
+
+  .card ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .card-body {
+    font-size: 13px;
+    line-height: 25px;
+  }
+
+  .relet {
+    width: calc(50% - 10px);
+    margin: 5px 5px;
+  }
+
+  .off h2 {
+    font-size: 25px;
+  }
+
+  .gomzi {
+    width: 160px;
+  }
+}
+
+@media (max-width: 281.98px) {
+
+  .relet {
+    width: calc(38% - 10px);
+    margin: 5px 5px;
+  }
+
+  .visible {
+    display: block !important;
+  }
+
+  .play-btn button {
+    left: 55%;
+    top: 38%;
+  }
+}
+
+@media (min-width: 320px) and (max-width: 575px) {
+
+  .play-btn button {
+    top: 41%;
+    left: 55%;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+
+  .play-btn button {
+    left: 52%;
+    top: 45%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 992px) {
+  .video {
+    margin: 10px 25px 0px 25px !important;
+  }
+}
+
+@media (max-width: 575px) {
+
+  .video {
+    margin-left: 35px !important;
+    margin-right: 35px !important;
+  }
+
+  .meal a {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 575px) {
+
+  #fwg-owl .owl-prev,
+  #fwg-owl .owl-next {
+    padding: 6px 10px !important;
+  }
+
+  #fwg-owl .owl-next {
+    right: 0%;
+  }
+
+  #fwg-owl .owl-prev {
+    left: 72%;
+  }
+
+  .inquiry {
+    right: 30px;
+    font-size: 35px;
+    padding: 2px 13px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+
+  #fwg-owl .owl-prev,
+  #fwg-owl .owl-next {
+    padding: 6px 10px !important;
+    border-radius: 50% !important;
+  }
+
+  #fwg-owl .owl-next {
+    right: 0%;
+  }
+
+  #fwg-owl .owl-prev {
+    left: 82%;
+  }
+
+  .inquiry {
+    right: 5px;
+    font-size: 25px;
+    padding: 5px 10px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+  #fwg-owl .owl-prev,
+  #fwg-owl .owl-next {
+    padding: 6px 10px !important;
+    border-radius: 50% !important;
+  }
+
+  #fwg-owl .owl-next {
+    right: 0%;
+  }
+
+  #fwg-owl .owl-prev {
+    left: 86%;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+  #fwg-owl .owl-prev,
+  #fwg-owl .owl-next {
+    padding: 6px 10px !important;
+    border-radius: 50% !important;
+  }
+
+  #fwg-owl .owl-next {
+    right: 1%;
+  }
+
+  #fwg-owl .owl-prev {
+    left: 88%;
+  }
+
+  .inquiry {
+    right: 5px;
+    font-size: 25px;
+    padding: 5px 10px;
+  }
+}
+@media (max-width: 400px) {
+.meal p {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 0.30 !important;
+  font-family: Nunito, sans-serif;
+  text-transform: capitalize !important;
+  margin-top: 45px;
+  margin-bottom: 10px;
+}
+}
+@media (max-width: 575px) {
+  .meal p {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 0.45 !important;
+    font-family: Nunito, sans-serif;
+    text-transform: capitalize !important;
+    margin-top: 45px;
+    margin-bottom: 10px;
+  }
+  .thumbnail-images {
+    display: flex;
+    max-width: 100%;
+    justify-content: center;
+  }
+  .thumbnail-image {
+    height: auto;
+    margin: 0;
+    padding: 0;
+    width: calc(100% - 30px) !important;
+}
+.thumbnail-image img{
+  width: 60px !important;
+}
+}
+
+@media (max-width: 767px) {
+
+  .img:before {
+    width: 0px;
+    height: 0px;
+  }
+}

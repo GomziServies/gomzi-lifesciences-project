@@ -1,0 +1,260 @@
+.h1,
+.h2,
+.h3 {
+    margin-top: 20px;
+    margin-bottom: 10px
+}
+
+.h1 {
+    font-size: 36px
+}
+
+.h2{
+    font-size: 30px
+}
+
+.h4 {
+    font-size: 18px
+}
+
+ol ol,
+ol ul,
+ul ol,
+ul ul {
+    margin-bottom: 0
+}
+
+.container {
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 16px;
+    padding-right: 16px
+}
+
+@media (min-width:768px) {
+    .container {
+        width: 720px;
+        padding-left: 24px;
+        padding-right: 24px
+    }
+}
+
+@media (min-width:992px) {
+    .container {
+        width: 944px
+    }
+}
+
+@media (min-width:1300px) {
+    .container {
+        width: 1252px
+    }
+}
+
+.container-fluid {
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 16px;
+    padding-right: 16px
+}
+
+@media (min-width:768px) {
+    .container-fluid {
+        padding-left: 24px;
+        padding-right: 24px
+    }
+}
+
+.row {
+    margin-left: -8px;
+    margin-right: -8px
+}
+
+@media (min-width:768px) {
+    .row {
+        margin-left: -8px;
+        margin-right: -8px
+    }
+}
+
+@media (min-width:1200px) {
+    .col-lg-8 {
+        width: 66.66666667%
+    }
+
+    .col-lg-4 {
+        width: 33.33333333%
+    }
+}
+
+article,
+details,
+footer,
+main,
+menu,
+nav,
+section,
+summary {
+    display: block
+}
+
+*,
+:after,
+:before {
+    -moz-box-sizing: border-box;
+    box-sizing: border-box
+}
+
+a {
+    text-decoration: none
+}
+
+img {
+    vertical-align: middle;
+    border: 0
+}
+
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6{
+    font-family: inherit;
+    font-weight: 500;
+    line-height: 1.1;
+    color: inherit
+}
+
+.h4,
+.h5,
+.h6{
+    margin-top: 10px;
+    margin-bottom: 10px
+}
+
+ol,
+ul {
+    margin-top: 0;
+    margin-bottom: 10px
+}
+
+
+.col-lg-12,
+.col-lg-2,
+.col-lg-3,
+.col-lg-4,
+.col-lg-5,
+.col-lg-6,
+.col-lg-7,
+.col-lg-8,
+.col-lg-9,
+.col-md-10,
+.col-md-12,
+.col-md-2,
+.col-md-3,
+.col-md-4,
+.col-md-5,
+.col-md-6,
+.col-md-8,
+.col-sm-6 {
+    position: relative;
+    min-height: 1px;
+    padding-right: 8px;
+    padding-left: 8px
+}
+
+@media (min-width:768px) {
+
+    
+    .col-sm-6 {
+        float: left
+    }
+}
+
+@media (min-width:992px) {
+
+    
+    .col-md-10,
+    .col-md-12,
+    .col-md-2,
+    .col-md-3,
+    .col-md-4,
+    .col-md-5,
+    .col-md-6,
+    .col-md-8 {
+        float: left
+    }
+
+    .col-md-6 {
+        width: 50%
+    }
+
+    .col-md-3 {
+        width: 25%
+    }
+}
+
+@media (min-width:1200px) {
+
+    
+    .col-lg-12,
+    .col-lg-2,
+    .col-lg-3,
+    .col-lg-4,
+    .col-lg-5,
+    .col-lg-6,
+    .col-lg-7,
+    .col-lg-8,
+    .col-lg-9 {
+        float: left
+    }
+}
+
+
+.container-fluid:after,
+.container-fluid:before,
+.container:after,
+.container:before,
+.nav:after,
+.nav:before,
+.row:after,
+.row:before {
+    display: table;
+    content: " "
+}
+
+
+.container-fluid:after,
+.container:after,
+.nav:after,
+.row:after {
+    clear: both
+} 
+
+p {
+    margin: 0
+}
+
+img {
+    height: auto;
+    max-width: 100%;
+}
+
+a,
+a:active,
+a:hover,
+a:link {
+    text-decoration: none;
+    justify-content: space-between;
+    -webkit-align-items: center;
+    -moz-box-align: center;
+    -ms-flex-align: center;
+    align-items: center
+}
+
+body {
+    max-width: 100%;
+    margin: 0
+}
+
